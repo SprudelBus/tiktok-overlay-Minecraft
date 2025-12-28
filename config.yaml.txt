@@ -1,0 +1,22 @@
+defaultDurationMs: 8000
+
+layout:
+  rows: 2
+  cols: 2
+  gapPx: 0
+  fit: fill
+
+pages:
+  - durationMs: 8000
+    slots:
+      - src: "images/Bild1.png"
+      - src: "images/Bild2.png"
+      - src: "images/Bild3.png"
+      - src: "images/Bild4.png"
+
+  - durationMs: 8000
+    slots:
+      - src: "images/Bild5.png"
+      - src: "images/Bild6.png"
+      - src: "images/Bild7.png"
+      - src: "images/Bild8.png"
